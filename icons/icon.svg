@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="0" fill="#0e1726"/>
+  <circle cx="256" cy="256" r="232" fill="#1f5cc0"/>
+  <!-- tram front -->
+  <rect x="146" y="118" width="220" height="250" rx="46" fill="#ef7c00"/>
+  <rect x="170" y="146" width="172" height="104" rx="18" fill="#cfe3ff"/>
+  <rect x="196" y="126" width="120" height="14" rx="7" fill="#0b0b0b"/>
+  <circle cx="190" cy="320" r="18" fill="#ffe2b8"/>
+  <circle cx="322" cy="320" r="18" fill="#ffe2b8"/>
+  <rect x="224" y="300" width="64" height="38" rx="8" fill="#0b0b0b"/>
+  <text x="256" y="328" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="30" fill="#ffb000">S1</text>
+  <!-- rails -->
+  <path d="M180 368 L130 452 M332 368 L382 452" stroke="#cfd6e0" stroke-width="16" stroke-linecap="round"/>
+  <path d="M150 420 H362" stroke="#cfd6e0" stroke-width="12" stroke-linecap="round"/>
+  <!-- swipe arrow -->
+  <path d="M96 210 C 60 150, 90 96, 150 84" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round"/>
+  <path d="M132 58 L 166 84 L 132 112" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
