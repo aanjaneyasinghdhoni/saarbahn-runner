@@ -1,7 +1,7 @@
 {
-  "name": "Saarbahn Surfer",
-  "short_name": "Saarbahn Surfer",
-  "description": "Endless-Runner durch Saarbrücken: Avi hat den Döner geklaut!",
+  "name": "Saarbrigge Bahn",
+  "short_name": "Saarbrigge Bahn",
+  "description": "Endless-Runner durch Saarbrücken: der Döner is geklaut – lauf!",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
