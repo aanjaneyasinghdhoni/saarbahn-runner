@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Saarbrigge Bahn – App-Symbol C"><title>Saarbrigge Bahn – App-Symbol C</title>
+  <defs><radialGradient id="cG" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#25344f"/><stop offset="1" stop-color="#0b1220"/></radialGradient></defs>
+  <rect width="512" height="512" fill="url(#cG)"/>
+  <g stroke="#ffb000" stroke-width="10" stroke-linecap="round" opacity=".9"><path d="M60 190 H120 M40 240 H118 M62 290 H120"/><path d="M452 190 H392 M472 240 H394 M450 290 H392"/></g>
+  <path d="M112 392 C150 478 362 478 400 392" stroke="#4fb3e8" stroke-width="22" fill="none" stroke-linecap="round"/>
+  <g transform="translate(130 100) scale(1.26)"><g>
+    <path d="M100 30 L78 14 M100 30 L122 14 M70 12 H130" stroke="#0b1220" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <rect x="52" y="26" width="96" height="12" rx="6" fill="#c9d3e3"/>
+    <path d="M46 36 H154 Q168 36 170 52 L176 158 Q177 178 158 178 H42 Q23 178 24 158 L30 52 Q32 36 46 36Z" fill="#ef7c00" stroke="#0b1220" stroke-width="5"/>
+    <rect x="66" y="44" width="68" height="15" rx="3" fill="#0b1220"/>
+    <rect x="71" y="48.5" width="14" height="6" rx="1.5" fill="#ffb000"/><rect x="89" y="48.5" width="40" height="6" rx="1.5" fill="#ffb000" opacity=".55"/>
+    <path d="M40 66 H160 L165 118 Q100 128 35 118Z" fill="#0e1726"/>
+    <path d="M58 70 L90 70 L60 112 L46 112Z" fill="#fff" opacity=".16"/>
+    <g transform="translate(134 84)">
+      <path d="M0 -4 V34" stroke="#d9d9d9" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M-9 0 H9 L6 24 H-6Z" fill="#c8783a"/><path d="M-8 6 H8 M-7.4 12 H7.4 M-6.8 18 H6.8" stroke="#8a4a1c" stroke-width="2"/>
+      <circle cx="-14" cy="-6" r="2.6" fill="#fff" opacity=".9"/></g>
+    <path d="M33 124 Q100 134 167 124 L169 146 H31Z" fill="#fff"/>
+    <path d="M30 150 H170 L172 158 Q172 172 158 172 H42 Q28 172 28 158Z" fill="#1f5cc0"/>
+    <circle cx="52" cy="140" r="8" fill="#fff4c2" stroke="#e0a400" stroke-width="2.5"/>
+    <circle cx="148" cy="140" r="8" fill="#fff4c2" stroke="#e0a400" stroke-width="2.5"/>
+    <rect x="88" y="174" width="24" height="10" rx="3" fill="#0b1220"/>
+  </g></g></svg>
