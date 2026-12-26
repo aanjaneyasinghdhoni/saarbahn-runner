@@ -1,0 +1,31 @@
+{
+ "attribution": "Elevation + orthophotos: © GeoBasis DE/LVGL-SL (2026), dl-de/by-2-0, www.lvgl.saarland.de",
+ "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0, https://www.govdata.de/dl-de/by-2-0",
+ "source": "https://geoportal.saarland.de/freewms/dgm layer sl_dgm1_2025 (grey ramp 137..697.8 m, 4x4 averaged); https://geoportal.saarland.de/freewms/dop layer sl_dop (DOP20 2026); EPSG:4326 GetMap",
+ "origin": {
+  "lat": 49.4955,
+  "lon": 6.5585
+ },
+ "units": "metres east / north of origin (public/data/saarschleife.json)",
+ "heightCode": "R*256+G = (h - 100 m) * 20; B = 255 where data",
+ "boxes": {
+  "near": {
+   "e0": -3250,
+   "e1": 2300,
+   "n0": -2450,
+   "n1": 3100
+  },
+  "core": {
+   "e0": -2700,
+   "e1": 1100,
+   "n0": -1500,
+   "n1": 2300
+  },
+  "far": {
+   "e0": -5600,
+   "e1": 6400,
+   "n0": -5000,
+   "n1": 5000
+  }
+ }
+}
