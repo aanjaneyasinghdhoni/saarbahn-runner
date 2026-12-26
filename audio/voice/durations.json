@@ -997,5 +997,11 @@
  "n_loc_ka8_em": 6.68,
  "n_loc_hb2_em": 3.26,
  "n_loc_hb5_em": 2.72,
- "n_loc_hb6_em": 5.05
+ "n_loc_hb6_em": 5.05,
+ "c_schleif": 1.18,
+ "c_schleif_lu": 1.48,
+ "c_schleif_ma": 1.27,
+ "c_schleif_so": 1.11,
+ "c_schleif_em": 1.25,
+ "c_schleif_am": 1.43
 }
